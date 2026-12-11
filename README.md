@@ -4,8 +4,8 @@
 
 **Free Music • Unlimited Downloads • Unlimited Customisation**
 
-[![Download APK](https://img.shields.io/badge/Download-Sonix.apk-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ishanmlaaick-ops/Sonix/releases/download/v1.0.0/Sonix.apk)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-06b6d4?style=for-the-badge&logo=github)](https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v1.0.0)
+[![Download APK](https://img.shields.io/badge/Download-Sonix.apk-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ishanmlaaick-ops/Sonix/releases/download/v1.1.4/Sonix.apk)
+[![Release](https://img.shields.io/badge/Release-v1.1.4-06b6d4?style=for-the-badge&logo=github)](https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v1.1.4)
 [![Instagram](https://img.shields.io/badge/Instagram-%40yuki__akumai-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yuki_akumai)
 
 ---
@@ -18,7 +18,7 @@
 
 ### 📲 Download
 
-- **Direct APK:** [`Sonix.apk`](https://github.com/ishanmlaaick-ops/Sonix/releases/download/v1.0.0/Sonix.apk)
+- **Direct APK:** [`Sonix.apk`](https://github.com/ishanmlaaick-ops/Sonix/releases/download/v1.1.4/Sonix.apk)
 - **Download Page:** [ishanmlaaick-ops.github.io/Sonix](https://ishanmlaaick-ops.github.io/Sonix/)
 
 ---
